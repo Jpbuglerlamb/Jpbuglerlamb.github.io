@@ -8,7 +8,7 @@ PROJECTS = [
         ),
         "tags": ["Python", "HTML/CSS", "JavaScript", "React", "Swift"],
         "code_url": "https://github.com/Jpbuglerlamb/HomeAI",
-        "live_url": "https://sungrid-61fz.onrender.com/battery.html",
+        "live_url": None,
     },
     {
         "name": "SunGrid",
@@ -21,7 +21,7 @@ PROJECTS = [
         ),
         "tags": ["Python", "Flask", "PostgreSQL", "JavaScript", "HTML/CSS"],
         "code_url": "https://github.com/Jpbuglerlamb/SunGrid",
-        "live_url": None,
+        "live_url": "https://sungrid-61fz.onrender.com/battery.html",
     },
     {
         "name": "Study planner",
