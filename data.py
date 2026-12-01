@@ -8,7 +8,7 @@ PROJECTS = [
         ),
         "tags": ["Python", "HTML/CSS", "JavaScript", "React", "Swift"],
         "code_url": "https://github.com/Jpbuglerlamb/HomeAI",
-        "live_url": None,
+        "live_url": "https://sungrid-61fz.onrender.com/battery.html",
     },
     {
         "name": "SunGrid",
